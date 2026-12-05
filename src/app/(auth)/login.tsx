@@ -35,7 +35,7 @@ export default function LoginScreen() {
 
       await signInWithEmailAndPassword(auth, email.trim(), password);
 
-      router.replace("/");
+      router.replace("/" as any);
     } catch (error: any) {
       Alert.alert(
         "Login Failed",

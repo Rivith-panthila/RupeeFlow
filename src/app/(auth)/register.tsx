@@ -77,7 +77,7 @@ export default function RegisterScreen() {
         [
           {
             text: 'Continue',
-            onPress: () => router.replace('/(tabs)'),
+            onPress: () => router.replace("/" as any),
           },
         ]
       );
