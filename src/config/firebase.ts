@@ -4,7 +4,7 @@ import { getAuth } from 'firebase/auth';
 import { initializeFirestore } from 'firebase/firestore';
 
 const firebaseConfig = {
-  apiKey: 'YOUR_API_KEY',
+  apiKey: "AIzaSyBcVLwuwcDysBz-8jvuDqzLv1OCu0ERQ20",
   authDomain: 'rupeeflow-f3e66.firebaseapp.com',
   projectId: 'rupeeflow-f3e66',
   storageBucket: 'rupeeflow-f3e66.firebasestorage.app',
